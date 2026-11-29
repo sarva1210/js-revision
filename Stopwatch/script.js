@@ -460,7 +460,7 @@ function updateStats(){
 
     const progress =
         Math.min(
-            (completedSessions / dailyGoal) * 100,
+ (completedSessions / dailyGoal) * 100,
             100
         );
 
@@ -479,15 +479,12 @@ function toggleSound(){
         audioPlayer.play()
             .then(() => {
 
-                soundPlayBtn.innerHTML =
-                    '<i class="fa-solid fa-pause"></i>';
+                soundPlayBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
 
             })
             .catch(() => {
 
-                showToast(
-                    "Add the audio files to assets/audio"
-                );
+                showToast( "Add the audio files to assets/audio" );
 
             });
 
