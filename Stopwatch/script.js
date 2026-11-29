@@ -407,14 +407,9 @@ function completeFocusSession(){
 function startBreak(minutes){
     stopTimer();
 
-    currentPomoDuration =
-        minutes;
-
-    remainingSeconds =
-        minutes * 60;
-
-    totalSeconds =
-        remainingSeconds;
+    currentPomoDuration = minutes;
+    remainingSeconds = minutes * 60;
+    totalSeconds = remainingSeconds;
 
     pomoButtons.forEach(button => {
         button.classList.remove("active");
