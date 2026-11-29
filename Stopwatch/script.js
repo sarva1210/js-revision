@@ -394,13 +394,9 @@ function completeFocusSession(){
     }
 
     if(longBreak){
-        showToast(
-            "Amazing! Take a 15 minute break."
-        );
+        showToast( "Amazing! Take a 15 minute break." );
     }else{
-        showToast(
-            "Great work! Take a 5 minute break."
-        );
+        showToast( "Great work! Take a 5 minute break." );
     }
 
     remainingSeconds = 0;
