@@ -526,14 +526,12 @@ function changeSound(sound){
             selectedButton.querySelector("span");
 
         if(label){
-            soundName.textContent =
-                label.textContent;
+            soundName.textContent = label.textContent;
         }
 
     }
 
-    soundPlayBtn.innerHTML =
-        '<i class="fa-solid fa-play"></i>';
+    soundPlayBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
 
     localStorage.setItem(
         "focusflow-sound",
