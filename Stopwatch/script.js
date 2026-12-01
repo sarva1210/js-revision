@@ -549,8 +549,7 @@ function setVolume(value){
             )
         );
 
-    audioPlayer.volume =
-        volume;
+    audioPlayer.volume = volume;
 
     localStorage.setItem(
         "focusflow-volume",
