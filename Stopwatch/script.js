@@ -502,11 +502,9 @@ function changeSound(sound){
 
     audioPlayer.pause();
 
-    audioPlayer.src =
-        sounds[sound];
+    audioPlayer.src = sounds[sound];
 
-    audioPlayer.volume =
-        Number(volumeSlider.value);
+    audioPlayer.volume = Number(volumeSlider.value);
 
     soundButtons.forEach(button => {
 
