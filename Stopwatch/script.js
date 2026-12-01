@@ -490,8 +490,7 @@ function toggleSound(){
 
     audioPlayer.pause();
 
-    soundPlayBtn.innerHTML =
-        '<i class="fa-solid fa-play"></i>';
+    soundPlayBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
 }
 
 function changeSound(sound){
