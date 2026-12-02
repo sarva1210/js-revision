@@ -559,8 +559,7 @@ function changeBackground(background){
         return;
     }
 
-    document.body.style.backgroundImage =
-        `url("${backgrounds[background]}")`;
+    document.body.style.backgroundImage = `url("${backgrounds[background]}")`;
 
     backgroundOptions.forEach(option => {
 
