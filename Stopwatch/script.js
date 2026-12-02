@@ -551,10 +551,7 @@ function setVolume(value){
 
     audioPlayer.volume = volume;
 
-    localStorage.setItem(
-        "focusflow-volume",
-        volume
-    );
+    localStorage.setItem( "focusflow-volume", volume );
 }
 
 function changeBackground(background){
