@@ -581,9 +581,7 @@ function changeBackground(background){
 
     localStorage.setItem( "focusflow-background", background );
 
-    showToast(
-        "Background changed"
-    );
+    showToast( "Background changed" );
 
     backgroundOptions.forEach(option => {
 
