@@ -603,8 +603,7 @@ function updateGreeting(){
     const hour = now.getHours();
 
     if(hour < 12){
-        greetingText.textContent =
-            "Good Morning";
+        greetingText.textContent = "Good Morning";
     }else if(hour < 18){
         greetingText.textContent =
             "Good Afternoon";
