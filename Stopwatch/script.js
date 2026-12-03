@@ -605,8 +605,7 @@ function updateGreeting(){
     if(hour < 12){
         greetingText.textContent = "Good Morning";
     }else if(hour < 18){
-        greetingText.textContent =
-            "Good Afternoon";
+        greetingText.textContent = "Good Afternoon";
     }else{
         greetingText.textContent =
             "Good Evening";
