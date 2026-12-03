@@ -607,8 +607,7 @@ function updateGreeting(){
     }else if(hour < 18){
         greetingText.textContent = "Good Afternoon";
     }else{
-        greetingText.textContent =
-            "Good Evening";
+        greetingText.textContent = "Good Evening";
     }
 
     currentDate.textContent = now.toLocaleDateString(
