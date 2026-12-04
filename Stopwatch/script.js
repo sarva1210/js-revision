@@ -626,9 +626,7 @@ function showToast(message){
 
     toast.classList.add( "show" );
 
-    clearTimeout(
-        showToast.timeout
-    );
+    clearTimeout( showToast.timeout );
 
     showToast.timeout =setTimeout(() => {
         toast.classList.remove(
