@@ -645,8 +645,7 @@ function notifyUser(title,message){
     }
 
     if(
-        Notification.permission ===
-        "granted"
+        Notification.permission === "granted"
     ){
 
         new Notification(
