@@ -670,9 +670,7 @@ function requestNotificationPermission(){
 
 
 function toggleBackgroundMenu(){
-    backgroundMenu.classList.toggle(
-        "show"
-    );
+    backgroundMenu.classList.toggle( "show" );
 
     settingsMenu.classList.remove(
         "show"
