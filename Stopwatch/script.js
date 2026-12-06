@@ -676,13 +676,9 @@ function toggleBackgroundMenu(){
 }
 
 function toggleSettingsMenu(){
-    settingsMenu.classList.toggle(
-        "show"
-    );
+    settingsMenu.classList.toggle( "show" );
 
-    backgroundMenu.classList.remove(
-        "show"
-    );
+    backgroundMenu.classList.remove( "show" );
 }
 
 
