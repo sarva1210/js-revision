@@ -728,9 +728,7 @@ function loadSettings(){
     }
 
     const savedVolume =
-        localStorage.getItem(
-            "focusflow-volume"
-        );
+        localStorage.getItem( "focusflow-volume" );
 
     if(savedVolume !== null){
 
