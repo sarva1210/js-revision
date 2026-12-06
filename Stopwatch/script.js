@@ -719,17 +719,12 @@ function loadSettings(){
     }
 
     const savedSound =
-        localStorage.getItem(
-            "focusflow-sound"
-        );
+        localStorage.getItem( "focusflow-sound" );
 
     if(
-        savedSound &&
-        sounds[savedSound]
+        savedSound && sounds[savedSound]
     ){
-        changeSound(
-            savedSound
-        );
+        changeSound( savedSound );
     }
 
     const savedVolume =
