@@ -698,11 +698,7 @@ async function toggleFullscreen(){
         }
 
     }catch(error){
-
-        showToast(
-            "Fullscreen unavailable"
-        );
-
+        showToast( "Fullscreen unavailable" );
     }
 }
 
