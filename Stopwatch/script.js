@@ -705,8 +705,7 @@ async function toggleFullscreen(){
 
 function loadSettings(){
 
-    const savedBackground =
-        localStorage.getItem( "focusflow-background" );
+    const savedBackground = localStorage.getItem( "focusflow-background" );
 
     if(
         savedBackground && backgrounds[savedBackground]
@@ -714,8 +713,7 @@ function loadSettings(){
         changeBackground( savedBackground );
     }
 
-    const savedSound =
-        localStorage.getItem( "focusflow-sound" );
+    const savedSound = localStorage.getItem( "focusflow-sound" );
 
     if(
         savedSound && sounds[savedSound]
