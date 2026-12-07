@@ -721,8 +721,7 @@ function loadSettings(){
         changeSound( savedSound );
     }
 
-    const savedVolume =
-        localStorage.getItem( "focusflow-volume" );
+    const savedVolume = localStorage.getItem( "focusflow-volume" );
 
     if(savedVolume !== null){
 
@@ -735,9 +734,7 @@ function loadSettings(){
     }
 
     const savedDuration =
-        localStorage.getItem(
-            "focusflow-duration"
-        );
+        localStorage.getItem( "focusflow-duration" );
 
     if(savedDuration){
         currentPomoDuration =  Number(savedDuration);
