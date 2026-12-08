@@ -788,9 +788,7 @@ function handleKeyboard(event){
 
     if(event.key === "Escape"){
 
-        backgroundMenu.classList.remove(
-            "show"
-        );
+        backgroundMenu.classList.remove( "show" );
 
         settingsMenu.classList.remove(
             "show"
