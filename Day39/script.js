@@ -225,13 +225,10 @@ function renderHistory() {
 
 // Clear history
 clearHistoryBtn.addEventListener("click", () => {
-
     history = [];
-
     localStorage.removeItem("passwordHistory");
 
     renderHistory();
-
     showToast("History Cleared!");
 });
 
