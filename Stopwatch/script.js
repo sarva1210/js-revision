@@ -805,11 +805,7 @@ modeButtons.forEach(button => {
 pomoButtons.forEach(button => {
 
     button.addEventListener( "click", () => {
-
-            changePomodoroDuration(
-                button.dataset.duration
-            );
-
+            changePomodoroDuration( button.dataset.duration );
     });
 
 });
