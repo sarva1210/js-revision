@@ -146,9 +146,7 @@ function showToast(message) {
 
 // Save history in localStorage
 function saveHistory(pass) {
-
     history = history.filter(item => item !== pass);
-
     history.unshift(pass);
 
     if (history.length > 5) {
@@ -156,9 +154,7 @@ function saveHistory(pass) {
     }
 
     localStorage.setItem("passwordHistory", JSON.stringify(history));
-
     renderHistory();
-
 }
 
 // Render history
