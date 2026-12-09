@@ -30,6 +30,7 @@ function missing(arr) {
 console.log(missing([1, 2, 3, 5, 9]));
 
 
+
 // wap to capatalize the first letter of each word in a string
 function capitalize(str) {
     return str.split(' ').map(word => word[0].toUpperCase() + word.slice(1)).join(' ');
@@ -52,7 +53,6 @@ function sortArray(arr) {
     }
     return arr;
 }
-
 console.log(sortArray([5, 3, 12, 21, 46, 8, 1, 45, 2]));
 
 
@@ -67,7 +67,6 @@ function findLongestWord(str) {
     }
     return longestWord;
 }
-
 console.log(findlongestWord('The quick brown fox jumped over the lazy dog'));
 
 
