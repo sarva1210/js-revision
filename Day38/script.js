@@ -131,6 +131,7 @@ function countEvenOdd(arr){
 console.log(countEvenOdd([1,2,3,4,5,6]));
 
 
+
 // bubble sort
 function bubbleSort(arr){
     for(let i=0;i<arr.length;i++){
@@ -145,7 +146,6 @@ function bubbleSort(arr){
     }
     return arr;
 }
-
 console.log(bubbleSort([7,3,1,9,5]));
 
 
@@ -153,8 +153,8 @@ console.log(bubbleSort([7,3,1,9,5]));
 function common(arr1, arr2) {
     return arr1.filter(item => arr2.includes(item));
 }
-
 console.log(common([1,2,3,4],[3,4,5,6]));
+
 
 
 // Move Zeros to End of Array
@@ -164,7 +164,6 @@ function moveZeros(arr){
 
     return [...result,...zeros];
 }
-
 console.log(moveZeros([1,0,2,0,5,0]));
 
 
