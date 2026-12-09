@@ -77,7 +77,6 @@ function reverseWords(str) {
         .map(word => word.split("").reverse().join(""))
         .join(" ");
 }
-
 console.log(reverseWords("the quick brown fox jumped over the lazy dog"));
 
 
@@ -85,7 +84,6 @@ console.log(reverseWords("the quick brown fox jumped over the lazy dog"));
 function removeFalsy(arr) {
     return arr.filter(Boolean);
 }
-
 console.log(removeFalsy([0, 1, false, 2, "", 3, null]));
 
 
@@ -93,7 +91,6 @@ console.log(removeFalsy([0, 1, false, 2, "", 3, null]));
 function removeSpaces(str){
     return str.replace(/\s/g,"");
 }
-
 console.log(removeSpaces("the quick brown fox jumped over the lazy dog"));
 
 
