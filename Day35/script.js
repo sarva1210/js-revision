@@ -64,17 +64,13 @@ if(prevBtn){
 
 document.addEventListener("keydown",(e)=>{
     if(e.key==="ArrowRight"){
-
         nextSlide();
         restartAuto();
-
     }
 
     if(e.key==="ArrowLeft"){
-
         prevSlide();
         restartAuto();
-
     }
 });
 
@@ -103,17 +99,13 @@ document.addEventListener("touchend",(e)=>{
     const endX=e.changedTouches[0].clientX;
 
     if(startX-endX>50){
-
         nextSlide();
         restartAuto();
-
     }
 
     if(endX-startX>50){
-
         prevSlide();
         restartAuto();
-
     }
 });
 
