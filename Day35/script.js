@@ -83,8 +83,8 @@ function restartAuto(){
 
 startAuto();
 
-// Touch Swipe
 
+// Touch Swipe
 let startX=0;
 
 document.addEventListener("touchstart",(e)=>{
@@ -105,8 +105,8 @@ document.addEventListener("touchend",(e)=>{
     }
 });
 
-// Mouse Parallax
 
+// Mouse Parallax
 document.addEventListener("mousemove",(e)=>{
     const x=(e.clientX/window.innerWidth-.5)*20;
     const y=(e.clientY/window.innerHeight-.5)*20;
@@ -114,8 +114,8 @@ document.addEventListener("mousemove",(e)=>{
     slides[current].querySelector("img").style.transform=`scale(1.1) translate(${x}px,${y}px)`;
 });
 
-// Load Animation
 
+// Load Animation
 window.addEventListener("load",()=>{
     document.body.style.opacity="1";
 });
