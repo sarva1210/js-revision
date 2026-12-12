@@ -16,8 +16,8 @@ function showSlide(index){
 
 }
 
-// Next
 
+// Next
 function nextSlide(){
     current++;
 
@@ -28,8 +28,8 @@ function nextSlide(){
     showSlide(current);
 }
 
-// Previous
 
+// Previous
 function prevSlide(){
     current--;
 
@@ -40,8 +40,8 @@ function prevSlide(){
     showSlide(current);
 }
 
-// Buttons
 
+// Buttons
 nextBtns.forEach(btn=>{
     btn.addEventListener("click",()=>{
         nextSlide();
@@ -56,8 +56,8 @@ if(prevBtn){
     });
 }
 
-// Keyboard
 
+// Keyboard
 document.addEventListener("keydown",(e)=>{
     if(e.key==="ArrowRight"){
         nextSlide();
