@@ -44,10 +44,8 @@ function prevSlide(){
 
 nextBtns.forEach(btn=>{
     btn.addEventListener("click",()=>{
-
         nextSlide();
         restartAuto();
-
     });
 });
 
