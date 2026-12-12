@@ -53,10 +53,8 @@ nextBtns.forEach(btn=>{
 
 if(prevBtn){
     prevBtn.addEventListener("click",()=>{
-
         prevSlide();
         restartAuto();
-
     });
 }
 
