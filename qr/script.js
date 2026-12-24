@@ -15,6 +15,16 @@ qrSize.addEventListener("change",(e)=>{
     isEmptyInput();
 });
 
+downloadBtn.addEventListener("click",()=>{
+    let img = document.querySelector('.qr-body img');
+    if(img !== null){
+        let img_attribute = img.getAttribute('src');
+        downloadBtn.setAttribute('href', img_attribute);
+    }else{
+        downloadBtn.setAttribute('href', `${document.querySelector('canvas').toDataURL()}`);
+    }
+});
+
 function isEmptyInput(){
     qrText.value.length > 0 ? generateQRCode() : alert("Please enter text or URL to generate QR Code");
 }
