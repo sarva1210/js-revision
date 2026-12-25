@@ -1,0 +1,21 @@
+:root{
+    /* bg colors */
+    --bg-primary-color: rgb(17,17,17);
+    --bg-secondary-color: rgb(34,34,34);
+    --bg-active-color: rgb(233,233,233);
+    --bg-danger-color: rgb(135, 3, 3);
+    --bg-success-color: rgb(3, 176, 3);
+
+    /* text colors */
+    --text-primary-color: rgb(255,255,255);
+    --text-secondary-color: rgb(200,200,200);
+    --text-tertiary-color: rgb(150,150,150);
+    --text-active-color: rgb(24,24,24);
+
+    /* paddings */
+    --padding-sm: 0.5rem;
+    --padding-md: 1rem;
+    --padding-lg: 1.5rem;
+    --padding-xl: 2rem;
+    --padding-2xl: 3rem;
+}
