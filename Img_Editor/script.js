@@ -1,4 +1,4 @@
-const filters = {
+let filters = {
     brightness: {
         value: 100,
         min: 0,
@@ -6,12 +6,6 @@ const filters = {
         unit: "%"
     },
     contrast: {
-        value: 100,
-        min: 0,
-        max: 200,
-        unit: "%"
-    },
-    exposure: {
         value: 100,
         min: 0,
         max: 200,
@@ -61,6 +55,13 @@ const filters = {
     }
 }
 
+const imgCanvas = document.querySelector("#image-canvas")
+const imgInput = document.querySelector("#image-input")
+const canvasCtx = imgCanvas.getContext("2d")
+const resetBtn = document.querySelector("#reset-btn")
+const downloadBtn = document.querySelector("#download-btn")
+const presetsContainer = document.querySelector(".presets")
+
 const filtersContainer = document.querySelector(".filters")
 
 function createFilterElement(name, unit="%", value, min, max){
@@ -80,10 +81,10 @@ function createFilterElement(name, unit="%", value, min, max){
     div.appendChild(p)
     div.appendChild(input)
 
+    input.addEventListener("input", (e) => {
+        filters[name].value = input.value
+        applyFilters()
+    })
+
     return div
 }
-
-Object.keys(filters).forEach(key => {
-    const filterElement = createFilterElement(key, filters[key].unit, filters[key].value, filters[key].min, filters[key].max)
-    filtersContainer.appendChild(filterElement)
-})    
