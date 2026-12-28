@@ -114,3 +114,17 @@ imgInput.addEventListener("change", (e) => {
         canvasCtx.drawImage(img, 0, 0)
     }
 })
+
+function applyFilters() {
+    canvasCtx.clearRect(0, 0, imgCanvas.width, imgCanvas.height)
+    canvasCtx.filter = `brightness(${filters.brightness.value}${filters.brightness.unit}) 
+    contrast(${filters.contrast.value}${filters.contrast.unit}) 
+    saturate(${filters.saturation.value}${filters.saturation.unit}) 
+    hue-rotate(${filters.hueRotation.value}${filters.hueRotation.unit}) 
+    blur(${filters.blur.value}${filters.blur.unit}) 
+    grayscale(${filters.grayscale.value}${filters.grayscale.unit}) 
+    sepia(${filters.sepia.value}${filters.sepia.unit}) 
+    opacity(${filters.opacity.value}${filters.opacity.unit}) 
+    invert(${filters.invert.value}${filters.invert.unit})`.trim()
+    canvasCtx.drawImage(image, 0, 0)
+}
