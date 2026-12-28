@@ -55,6 +55,8 @@ let filters = {
     }
 }
 
+let file = null
+let image = null
 const imgCanvas = document.querySelector("#image-canvas")
 const imgInput = document.querySelector("#image-input")
 const canvasCtx = imgCanvas.getContext("2d")
@@ -88,3 +90,11 @@ function createFilterElement(name, unit="%", value, min, max){
 
     return div
 }
+
+function createFilters(){
+    Object.keys(filters).forEach(key => {
+        const filterElement = createFilterElement(key, filters[key].unit, filters[key].value, filters[key].min, filters[key].max)
+        filtersContainer.appendChild(filterElement)
+    })
+}
+createFilters()
