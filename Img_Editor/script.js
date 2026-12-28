@@ -98,3 +98,19 @@ function createFilters(){
     })
 }
 createFilters()
+
+imgInput.addEventListener("change", (e) => {
+    const file = e.target.files[0]
+    const imagePlaceholder = document.querySelector(".placeholder")
+    imgCanvas.style.display = "block"
+    imagePlaceholder.style.display = "none"
+
+    const img = new Image()
+    img.src = URL.createObjectURL(file)
+    img.onload = () => {
+        image = img
+        imgCanvas.width = img.width
+        imgCanvas.height = img.height
+        canvasCtx.drawImage(img, 0, 0)
+    }
+})
