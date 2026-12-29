@@ -190,3 +190,10 @@ resetBtn.addEventListener("click", () => {
     filtersContainer.innerHTML = ""
     createFilters()
 })
+
+downloadBtn.addEventListener("click", () => {
+    const link = document.createElement("a")
+    link.download = "edited-image.png"
+    link.href = imgCanvas.toDataURL()
+    link.click()
+})
