@@ -294,4 +294,64 @@ const presets = {
         opacity: 100,
         invert: 0
     },
+
+    faded: {
+        brightness: 115,
+        contrast: 75,
+        saturation: 65,
+        hueRotation: 0,
+        blur: 0,
+        grayscale: 15,
+        sepia: 15,
+        opacity: 100,
+        invert: 0
+    },
+
+    retro: {
+        brightness: 105,
+        contrast: 120,
+        saturation: 130,
+        hueRotation: 15,
+        blur: 0,
+        grayscale: 0,
+        sepia: 30,
+        opacity: 100,
+        invert: 0
+    },
+
+    dreamy: {
+        brightness: 120,
+        contrast: 85,
+        saturation: 110,
+        hueRotation: 10,
+        blur: 2,
+        grayscale: 0,
+        sepia: 10,
+        opacity: 100,
+        invert: 0
+    },
+
+    vivid: {
+        brightness: 110,
+        contrast: 125,
+        saturation: 180,
+        hueRotation: 0,
+        blur: 0,
+        grayscale: 0,
+        sepia: 0,
+        opacity: 100,
+        invert: 0
+    },
+
+    sunset: {
+        brightness: 110,
+        contrast: 115,
+        saturation: 145,
+        hueRotation: 330,
+        blur: 0,
+        grayscale: 0,
+        sepia: 25,
+        opacity: 100,
+        invert: 0
+    },
 }
