@@ -246,4 +246,52 @@ const presets = {
         opacity: 100,
         invert: 0
     },
+
+    cinematic: {
+        brightness: 90,
+        contrast: 145,
+        saturation: 120,
+        hueRotation: 340,
+        blur: 0,
+        grayscale: 5,
+        sepia: 15,
+        opacity: 100,
+        invert: 0
+    },
+
+    noir: {
+        brightness: 90,
+        contrast: 150,
+        saturation: 0,
+        hueRotation: 0,
+        blur: 0,
+        grayscale: 100,
+        sepia: 0,
+        opacity: 100,
+        invert: 0
+    },
+
+    warm: {
+        brightness: 110,
+        contrast: 105,
+        saturation: 125,
+        hueRotation: 350,
+        blur: 0,
+        grayscale: 0,
+        sepia: 20,
+        opacity: 100,
+        invert: 0
+    },
+
+    cool: {
+        brightness: 105,
+        contrast: 110,
+        saturation: 115,
+        hueRotation: 190,
+        blur: 0,
+        grayscale: 0,
+        sepia: 0,
+        opacity: 100,
+        invert: 0
+    },
 }
