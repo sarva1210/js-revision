@@ -197,3 +197,53 @@ downloadBtn.addEventListener("click", () => {
     link.href = imgCanvas.toDataURL()
     link.click()
 })
+
+const presets = {
+    original: {
+        brightness: 100,
+        contrast: 100,
+        saturation: 100,
+        hueRotation: 0,
+        blur: 0,
+        grayscale: 0,
+        sepia: 0,
+        opacity: 100,
+        invert: 0
+    },
+
+    drama: {
+        brightness: 95,
+        contrast: 160,
+        saturation: 140,
+        hueRotation: 0,
+        blur: 0,
+        grayscale: 10,
+        sepia: 0,
+        opacity: 100,
+        invert: 0
+    },
+
+    vintage: {
+        brightness: 110,
+        contrast: 90,
+        saturation: 75,
+        hueRotation: 350,
+        blur: 0,
+        grayscale: 10,
+        sepia: 35,
+        opacity: 100,
+        invert: 0
+    },
+
+    oldSchool: {
+        brightness: 105,
+        contrast: 85,
+        saturation: 60,
+        hueRotation: 0,
+        blur: 0,
+        grayscale: 35,
+        sepia: 50,
+        opacity: 100,
+        invert: 0
+    },
+}
