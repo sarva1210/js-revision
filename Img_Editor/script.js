@@ -366,4 +366,16 @@ const presets = {
         opacity: 100,
         invert: 0
     },
-}
+
+    fadedBlackWhite: {
+        brightness: 115,
+        contrast: 80,
+        saturation: 0,
+        hueRotation: 0,
+        blur: 0,
+        grayscale: 100,
+        sepia: 10,
+        opacity: 100,
+        invert: 0
+    }
+};
