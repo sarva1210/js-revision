@@ -393,5 +393,7 @@ Object.keys(presets).forEach(presetName => {
         })
 
         applyFilters()
+        filtersContainer.innerHTML=""
+        createFilters()
     })
 })
