@@ -354,4 +354,16 @@ const presets = {
         opacity: 100,
         invert: 0
     },
+
+    arctic: {
+        brightness: 115,
+        contrast: 120,
+        saturation: 90,
+        hueRotation: 200,
+        blur: 0,
+        grayscale: 15,
+        sepia: 0,
+        opacity: 100,
+        invert: 0
+    },
 }
