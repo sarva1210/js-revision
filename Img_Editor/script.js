@@ -379,3 +379,10 @@ const presets = {
         invert: 0
     }
 };
+
+Object.keys(presets).forEach(presetName => {
+    const presetButton = document.createElement("button"); 
+    presetButton.classList.add("btn");
+    presetButton.innerText = presetName;
+    presetsContainer.appendChild(presetButton);
+})
